@@ -11,3 +11,5 @@ How many bombs the player can have on screen at the same time
 
 ### Bomb explosion reach
 
+## Lifes
+By default one, but could be more?
