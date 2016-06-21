@@ -6,6 +6,7 @@ How does it change? Linearly? Exponentially? By some prefixed values?
 
 ### Bombs
 How many bombs the player can have on screen at the same time
+
 Minimum 1
 
 ### Bomb explosion delay
