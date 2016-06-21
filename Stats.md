@@ -14,5 +14,9 @@ Minimum 1
 
 ### Bomb explosion reach
 
+How many tiles the explosion reaches in each direction
+
+Minimum 1 (0?)
+
 ### Lifes
 By default one, but could be more?
