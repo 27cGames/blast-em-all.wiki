@@ -1,5 +1,8 @@
 Possible stats, some may not actually apply (delete later)
 
+### Player actions
+Can the players jump over things? destroy things? and other types of interaction with the enviroment different from walk and put bombs/mines/... .
+
 ### Speed
 Affects any other stat? (e.g. explosion delay)
 How does it change? Linearly? Exponentially? By some prefixed values?
