@@ -8,6 +8,8 @@ Range (initial range, Short, Normal, Long)
 
 Description
 
+Consider introducing to the game a new "secondary bomb/weapon" concept (some of the bombs listed below should be part of this new category).
+
 ## Standard bomb
 Range: Normal
 
@@ -58,3 +60,19 @@ This bomb creates clones of the player who uses it. They will go randomly over t
 Range: Short
 
 A player needs to be adjacent to another player. When activated a countdown starts for the victim. In order to scape the victim needs to reach another player and pass the bomb to him.
+
+## Gravity well bomb
+Range: Medium
+
+Attracts any item/bomb/player within its action ratio. After exploding a gravity zone is active on the area an amount of time that will depend on the player's flame length stat.
+
+## Wall-building bomb
+Range: Normal
+
+This bomb creates new destructible blocks (containing random items [if any]).
+
+## Ice bomb
+Range: Normal
+
+This bomb freezes the enemies not allowing them to move for some seconds. Besides, it freezes the floor for some seconds making other players/bombs slide when they are on the affected zone. It can interrupt the effect of thermal bombs and viceversa. The freezing effects on the floor can be cancelled by using any "regular" bomb.
+
