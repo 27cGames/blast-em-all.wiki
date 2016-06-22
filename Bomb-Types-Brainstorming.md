@@ -76,7 +76,7 @@ Range: Normal
 
 This bomb freezes the enemies not allowing them to move for some seconds. Besides, it freezes the floor for some seconds making other players/bombs slide when they are on the affected zone. It can interrupt the effect of thermal bombs and viceversa. The freezing effects on the floor can be cancelled by using any "regular" bomb.
 
-## Smoke bomb
+## Smoke bomb (AKA Pep bomb)
 Range: Normal
 
 Fills the screen with smoke making unable to see an area for a few seconds
