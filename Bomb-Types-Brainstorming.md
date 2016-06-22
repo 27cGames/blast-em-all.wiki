@@ -79,11 +79,6 @@ This bomb freezes the enemies not allowing them to move for some seconds. Beside
 ## Smoke bomb (AKA Pep bomb)
 Range: Normal
 
-Fills the screen with smoke making unable to see an area for a few seconds
-
-## Smoke bomb
-Range: Normal
-
 Secondary bomb. Fills the screen with smoke making unable to see an area for a few seconds
 
 ## Mirage bomb
