@@ -9,7 +9,7 @@ Short term effect, the player loses control of the player: cannot move nor plant
 Attributes: 
 * **time** the player stays stunned, can vary from one cause to another
 
-Dead player
+### Dead player
 
 When a player dies, she can --
 
