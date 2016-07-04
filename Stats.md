@@ -23,3 +23,6 @@ Minimum 1 (0?)
 
 ### Lifes
 By default one, but could be more?
+
+### Movement
+Player speed. Can be increased (speed boost) or decreased (slow down)
